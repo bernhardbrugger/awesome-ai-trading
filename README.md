@@ -135,6 +135,7 @@ Rule of thumb: vectorised engines are fast for screening ideas but make look-ahe
 - [empyrical-reloaded](https://github.com/stefan-jansen/empyrical-reloaded) — Maintained fork of the risk and performance metrics behind Zipline and pyfolio (Sharpe, drawdown, alpha and beta).
 - [alphalens-reloaded](https://github.com/stefan-jansen/alphalens-reloaded) — Maintained fork of Quantopian's tool to test whether a predictive factor carries information (quantile returns, information coefficient, turnover).
 - [ffn](https://github.com/pmorissette/ffn) — Financial functions for Pandas: performance statistics, drawdowns, returns and plotting.
+- [FinanceToolkit](https://github.com/JerBouma/FinanceToolkit) — Over 1,100 financial ratios, models, performance and risk measures with every formula visible in the code; data from Financial Modeling Prep (free key: 250 requests a day, 5 years of data, US listings only) with Yahoo Finance as fallback, also usable as an MCP server (MIT).
 - [QuantLib](https://github.com/lballabio/QuantLib) — The standard open-source library for pricing derivatives, curves and fixed income (C++ with Python bindings, BSD-style licence).
 
 ---
