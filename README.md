@@ -187,6 +187,7 @@ Rule of thumb: vectorised engines are fast for screening ideas but make look-ahe
 - [BIS Data Portal](https://data.bis.org/) — Bank for International Settlements statistics: credit, exchange rates, property prices, derivatives turnover.
 - [CFTC Commitments of Traders](https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm) — Weekly futures positioning of large speculators and commercial hedgers; free, published on Fridays for Tuesday.
 - [U.S. Treasury Fiscal Data](https://fiscaldata.treasury.gov/) — Debt, auctions and interest-rate data from the US Treasury, with an open API.
+- [NeuPortal Forecast Ledger](https://doi.org/10.5281/zenodo.24051884) — About 7,400 resolved AI model forecasts on Polymarket questions, each SHA-256-hashed and timestamped into Bitcoin (OpenTimestamps) before publication and Brier-scored against the market price; CC BY 4.0 (proof files: [experiment-proofs](https://github.com/neuportalai-ui/experiment-proofs)).
 
 ### Alternative Data
 
