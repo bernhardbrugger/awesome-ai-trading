@@ -55,6 +55,7 @@ Few finance MCP servers are mature yet; the list stays short on purpose. Servers
 
 - [Massive MCP Server](https://github.com/massive-com/mcp_massive) — Official MCP server for Massive (formerly Polygon.io) market data; needs a Massive API key (MIT).
 - [SEC EDGAR MCP](https://github.com/stefanoamorelli/sec-edgar-mcp) — Filings, XBRL financials and insider forms from SEC EDGAR for MCP clients (AGPL-3.0).
+- [AutoCat](https://github.com/ij8055563-wq/Autocat-mec) — Read-only Solana token data for MCP clients: price, market cap, FDV, liquidity, 24h volume, holders, mint and freeze authority, LP locked, top holder, the Token-2022 transfer fee, and the RugCheck score with its open risk flags, plus 50 decoded Solana errors (MIT; stdio, no wallet, API key or sign-up).
 - [Alpaca MCP Server](https://github.com/alpacahq/alpaca-mcp-server) — Official server to query market data and place orders (paper or live) from an MCP client. Treat live trading with extreme care.
 
 ---
