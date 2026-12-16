@@ -55,6 +55,7 @@ Few finance MCP servers are mature yet; the list stays short on purpose. Servers
 
 - [Massive MCP Server](https://github.com/massive-com/mcp_massive) — Official MCP server for Massive (formerly Polygon.io) market data; needs a Massive API key (MIT).
 - [SEC EDGAR MCP](https://github.com/stefanoamorelli/sec-edgar-mcp) — Filings, XBRL financials and insider forms from SEC EDGAR for MCP clients (AGPL-3.0).
+- [Equibles MCP Server](https://equibles.com/mcp) — Hosted server for earnings call transcripts, full-text search in SEC filings, financial statements, 13F and insider holdings, short interest and daily prices; places no orders, but its portfolio and watchlist tools write to your Equibles account; free tier (100 requests a day), paid plans for option chains and intraday prices. The core is open source (AGPL-3.0), the hosted service is commercial.
 - [Alpaca MCP Server](https://github.com/alpacahq/alpaca-mcp-server) — Official server to query market data and place orders (paper or live) from an MCP client. Treat live trading with extreme care.
 
 ---
