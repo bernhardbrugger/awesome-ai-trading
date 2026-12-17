@@ -71,6 +71,7 @@ Few finance MCP servers are mature yet; the list stays short on purpose. Servers
 - [StatsForecast](https://github.com/Nixtla/statsforecast) — Fast statistical and econometric forecasting models.
 - [arch](https://github.com/bashtage/arch) — ARCH/GARCH volatility models and unit-root tests.
 - [statsmodels](https://github.com/statsmodels/statsmodels) — Statistical modelling and econometrics (ARIMA, regression, cointegration tests).
+- [AION](https://github.com/ztxtech/aion) — Time-series research harness that guides AI agents through forecasting experiments, sample and coverage checks, and independent evidence reviews.
 
 ---
 
