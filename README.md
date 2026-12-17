@@ -124,6 +124,7 @@ Rule of thumb: vectorised engines are fast for screening ideas but make look-ahe
 - [alpaca-py](https://github.com/alpacahq/alpaca-py) — Official Python SDK for Alpaca (stocks, options, crypto; paper trading available).
 - [ib_async](https://github.com/ib-api-reloaded/ib_async) — Python sync/async framework for Interactive Brokers; the maintained successor of `ib_insync`.
 - [CCXT](https://github.com/ccxt/ccxt) — One API for 100+ crypto exchanges, in Python, JavaScript, PHP, C# and Go.
+- [tradingview-webhook-trading-bot](https://github.com/Nyria-LLC/tradingview-webhook-trading-bot) — Self-hosted FastAPI bot that turns TradingView webhook alerts into stock and ETF orders at Alpaca, Tradier, tastytrade or Charles Schwab; dry run by default (MIT).
 
 ---
 
