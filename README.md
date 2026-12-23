@@ -293,7 +293,7 @@ Starting points for research, not recommendations. For a searchable collection w
 
 - [Machine Learning for Trading — Georgia Tech](https://lucylabs.gatech.edu/ml4t/) — Tucker Balch's course material, free.
 - [QuantConnect Learning](https://www.quantconnect.com/learning) — Free, interactive algorithmic-trading tutorials.
-- [Investment Management with Python and Machine Learning — EDHEC / Coursera](https://www.coursera.org/specializations/investment-management-python-machine-learning)
+- [Investment Management with Python and Machine Learning — EDHEC / Coursera](https://www.coursera.org/specializations/investment-management-python-machine-learning) — Four courses on portfolio construction, machine learning and alternative data for asset management, taught in Python.
 - [Financial Engineering and Risk Management — Columbia / Coursera](https://www.coursera.org/specializations/financialengineering) — Solid quantitative foundations.
 
 ---
