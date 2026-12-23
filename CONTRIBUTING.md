@@ -35,9 +35,19 @@ Every link is checked automatically on pull requests and once a month. You can r
 node scripts/check-links.mjs          # status of every link, archived / last push of GitHub repositories
 node scripts/repo-facts.mjs owner/name  # facts for a repository you want to add
 node scripts/arxiv-titles.mjs 2412.20138  # confirm title, authors and year of an arXiv paper
+node scripts/build-data.mjs --format  # every entry follows the format above (also checked on pull requests)
 ```
 
 Some sites block automated requests (403/429); those are listed in `.lychee.toml` and checked by hand.
+
+## The data file
+
+`data/list.json` is generated from `README.md`. You do not need to touch it in a pull request; the maintainer rebuilds it after the merge with `node scripts/build-data.mjs` (`--refresh` looks up every repository again).
+
+Each entry has `name`, `url`, `section`, `subsection`, `description`, `barely_maintained` (the ⚠️ mark), `links` (links inside the description), `repo` and `github`. `repo` is set only when the entry itself links to a GitHub repository. `github` then holds:
+
+- `license`: what GitHub detects. `NOASSERTION` means there is a licence file GitHub cannot name (often extra terms), `null` means none was found; read the repository in both cases.
+- `last_commit` (default branch), `last_release` and `archived`, as they were on the day in `checked`. They are a snapshot, not live values.
 
 ## Pull request steps
 

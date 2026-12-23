@@ -1,0 +1,20 @@
+name: Data
+on:
+  pull_request:
+    paths: ['README.md', 'data/**', 'scripts/build-data*', '.github/workflows/data.yml']
+  push:
+    branches: [main]
+    paths: ['README.md', 'data/**', 'scripts/build-data*', '.github/workflows/data.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  data:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: node scripts/build-data.mjs --format
+      - run: node --test scripts/build-data.test.mjs
+      # Contributors only edit README.md; the data file is rebuilt after the merge.
+      - if: github.event_name != 'pull_request'
+        run: node scripts/build-data.mjs --check

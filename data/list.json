@@ -1,0 +1,2004 @@
+[
+  {
+    "name": "TradingAgents",
+    "url": "https://github.com/TauricResearch/TradingAgents",
+    "section": "LLMs & AI Agents",
+    "subsection": null,
+    "description": "Multi-agent LLM framework that mimics a trading firm (analysts, researchers, trader, risk team). Paper: Xiao et al..",
+    "barely_maintained": false,
+    "links": [
+      {
+        "text": "Xiao et al.",
+        "url": "https://arxiv.org/abs/2412.20138"
+      }
+    ],
+    "repo": "TauricResearch/TradingAgents",
+    "github": {
+      "license": "Apache-2.0",
+      "last_commit": "2026-12-13",
+      "last_release": "2026-12-13",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "TradingAgents-CN",
+    "url": "https://github.com/hsliuping/TradingAgents-CN",
+    "section": "LLMs & AI Agents",
+    "subsection": null,
+    "description": "Chinese-enhanced multi-agent LLM research assistant for China A-share stocks (debate-style agents, screening, paper trading). Hybrid licence: Apache-2.0 for the core agent library and supporting code; proprietary source-available `app/`, `frontend/` and `core/` (personal evaluation and non-commercial education allowed; redistribution and commercial use of those dirs need a separate licence).",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "hsliuping/TradingAgents-CN",
+    "github": {
+      "license": "NOASSERTION",
+      "last_commit": "2026-12-02",
+      "last_release": "2026-12-02",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "ai-hedge-fund",
+    "url": "https://github.com/virattt/ai-hedge-fund",
+    "section": "LLMs & AI Agents",
+    "subsection": null,
+    "description": "Proof-of-concept team of LLM agents that analyse stocks (for education, no live trading).",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "virattt/ai-hedge-fund",
+    "github": {
+      "license": "MIT",
+      "last_commit": "2026-12-08",
+      "last_release": "2026-11-09",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "FinGPT",
+    "url": "https://github.com/AI4Finance-Foundation/FinGPT",
+    "section": "LLMs & AI Agents",
+    "subsection": null,
+    "description": "Open-source financial LLMs, with data pipelines and fine-tuning recipes.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "AI4Finance-Foundation/FinGPT",
+    "github": {
+      "license": "MIT",
+      "last_commit": "2026-12-15",
+      "last_release": "2026-04-08",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "FinRobot",
+    "url": "https://github.com/AI4Finance-Foundation/FinRobot",
+    "section": "LLMs & AI Agents",
+    "subsection": null,
+    "description": "Open-source AI agent platform for financial analysis, built on LLMs.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "AI4Finance-Foundation/FinRobot",
+    "github": {
+      "license": "Apache-2.0",
+      "last_commit": "2026-12-15",
+      "last_release": "2026-07-07",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "FinRL-X",
+    "url": "https://github.com/AI4Finance-Foundation/FinRL-Trading",
+    "section": "LLMs & AI Agents",
+    "subsection": null,
+    "description": "AI-native, modular infrastructure for quantitative trading from the FinRL team.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "AI4Finance-Foundation/FinRL-Trading",
+    "github": {
+      "license": "Apache-2.0",
+      "last_commit": "2026-09-18",
+      "last_release": "2026-03-25",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "Vibe-Trading",
+    "url": "https://github.com/HKUDS/Vibe-Trading",
+    "section": "LLMs & AI Agents",
+    "subsection": null,
+    "description": "Agent that turns finance questions into research reports, backtests and paper portfolios (MIT). It can also route live orders through a supported broker; treat that part with care.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "HKUDS/Vibe-Trading",
+    "github": {
+      "license": "MIT",
+      "last_commit": "2026-12-23",
+      "last_release": "2026-12-18",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "FinMem",
+    "url": "https://arxiv.org/abs/2311.13743",
+    "section": "LLMs & AI Agents",
+    "subsection": null,
+    "description": "Paper on an LLM trading agent with layered memory and a character profile; read it for the design, then check the authors' code yourself.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "RD-Agent",
+    "url": "https://github.com/microsoft/RD-Agent",
+    "section": "LLMs & AI Agents",
+    "subsection": null,
+    "description": "Microsoft's agent for automating data-driven R&D, including quantitative factor and model research.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "microsoft/RD-Agent",
+    "github": {
+      "license": "MIT",
+      "last_commit": "2026-09-23",
+      "last_release": "2026-09-23",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "FinBERT",
+    "url": "https://github.com/ProsusAI/finBERT",
+    "section": "LLMs & AI Agents",
+    "subsection": null,
+    "description": "Financial sentiment analysis with a pre-trained BERT model.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "ProsusAI/finBERT",
+    "github": {
+      "license": "Apache-2.0",
+      "last_commit": "2026-10-12",
+      "last_release": null,
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "LLM_trader (Semantic Signal)",
+    "url": "https://github.com/qrak/LLM_trader",
+    "section": "LLMs & AI Agents",
+    "subsection": null,
+    "description": "Paper-trading LLM agent that renders each closed candle's chart, retrieves its own closed trades as memory, and books a trade only after deterministic checks; every prompt and decision is public.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "qrak/LLM_trader",
+    "github": {
+      "license": "MIT",
+      "last_commit": "2026-12-10",
+      "last_release": "2026-12-18",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "Massive MCP Server",
+    "url": "https://github.com/massive-com/mcp_massive",
+    "section": "LLMs & AI Agents",
+    "subsection": "MCP Servers",
+    "description": "Official MCP server for Massive (formerly Polygon.io) market data; needs a Massive API key (MIT).",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "massive-com/mcp_massive",
+    "github": {
+      "license": "MIT",
+      "last_commit": "2026-10-08",
+      "last_release": "2026-05-05",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "SEC EDGAR MCP",
+    "url": "https://github.com/stefanoamorelli/sec-edgar-mcp",
+    "section": "LLMs & AI Agents",
+    "subsection": "MCP Servers",
+    "description": "Filings, XBRL financials and insider forms from SEC EDGAR for MCP clients (AGPL-3.0).",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "stefanoamorelli/sec-edgar-mcp",
+    "github": {
+      "license": "AGPL-3.0",
+      "last_commit": "2026-10-03",
+      "last_release": "2026-08-20",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "Equibles MCP Server",
+    "url": "https://github.com/daniel3303/Equibles",
+    "section": "LLMs & AI Agents",
+    "subsection": "MCP Servers",
+    "description": "Self-hostable MCP server for SEC filings with full-text search, financial statements, and 13F and insider holdings (AGPL-3.0); a hosted version with a free tier adds daily prices and earnings call transcripts.",
+    "barely_maintained": false,
+    "links": [
+      {
+        "text": "hosted version",
+        "url": "https://equibles.com/mcp"
+      }
+    ],
+    "repo": "daniel3303/Equibles",
+    "github": {
+      "license": "AGPL-3.0",
+      "last_commit": "2026-12-23",
+      "last_release": "2026-12-01",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "Alpaca MCP Server",
+    "url": "https://github.com/alpacahq/alpaca-mcp-server",
+    "section": "LLMs & AI Agents",
+    "subsection": "MCP Servers",
+    "description": "Official server to query market data and place orders (paper or live) from an MCP client. Treat live trading with extreme care.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "alpacahq/alpaca-mcp-server",
+    "github": {
+      "license": "MIT",
+      "last_commit": "2026-11-13",
+      "last_release": "2026-11-04",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "Kronos",
+    "url": "https://github.com/shiyu-coder/Kronos",
+    "section": "Time Series & Forecasting",
+    "subsection": null,
+    "description": "Foundation model for the \"language\" of financial candlesticks. Paper: Shi et al..",
+    "barely_maintained": false,
+    "links": [
+      {
+        "text": "Shi et al.",
+        "url": "https://arxiv.org/abs/2508.02739"
+      }
+    ],
+    "repo": "shiyu-coder/Kronos",
+    "github": {
+      "license": "MIT",
+      "last_commit": "2026-04-13",
+      "last_release": null,
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "Chronos",
+    "url": "https://github.com/amazon-science/chronos-forecasting",
+    "section": "Time Series & Forecasting",
+    "subsection": null,
+    "description": "Pretrained probabilistic time-series models from Amazon. Paper: Ansari et al..",
+    "barely_maintained": false,
+    "links": [
+      {
+        "text": "Ansari et al.",
+        "url": "https://arxiv.org/abs/2403.07815"
+      }
+    ],
+    "repo": "amazon-science/chronos-forecasting",
+    "github": {
+      "license": "Apache-2.0",
+      "last_commit": "2026-12-22",
+      "last_release": "2026-12-04",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "TimesFM",
+    "url": "https://github.com/google-research/timesfm",
+    "section": "Time Series & Forecasting",
+    "subsection": null,
+    "description": "Google's pretrained time-series foundation model. Paper: Das et al..",
+    "barely_maintained": false,
+    "links": [
+      {
+        "text": "Das et al.",
+        "url": "https://arxiv.org/abs/2310.10688"
+      }
+    ],
+    "repo": "google-research/timesfm",
+    "github": {
+      "license": "Apache-2.0",
+      "last_commit": "2026-12-17",
+      "last_release": "2026-08-28",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "Moirai (uni2ts)",
+    "url": "https://github.com/SalesforceAIResearch/uni2ts",
+    "section": "Time Series & Forecasting",
+    "subsection": null,
+    "description": "Salesforce's universal time-series forecasting transformer and its training code. Paper: Woo et al..",
+    "barely_maintained": false,
+    "links": [
+      {
+        "text": "Woo et al.",
+        "url": "https://arxiv.org/abs/2402.02592"
+      }
+    ],
+    "repo": "SalesforceAIResearch/uni2ts",
+    "github": {
+      "license": "Apache-2.0",
+      "last_commit": "2026-06-02",
+      "last_release": "2025-11-04",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "Darts",
+    "url": "https://github.com/unit8co/darts",
+    "section": "Time Series & Forecasting",
+    "subsection": null,
+    "description": "User-friendly forecasting and anomaly detection, from classical models to deep learning.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "unit8co/darts",
+    "github": {
+      "license": "Apache-2.0",
+      "last_commit": "2026-12-23",
+      "last_release": "2026-10-16",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "sktime",
+    "url": "https://github.com/sktime/sktime",
+    "section": "Time Series & Forecasting",
+    "subsection": null,
+    "description": "Unified scikit-learn-style framework for time-series ML.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "sktime/sktime",
+    "github": {
+      "license": "BSD-3-Clause",
+      "last_commit": "2026-12-23",
+      "last_release": "2026-11-08",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "StatsForecast",
+    "url": "https://github.com/Nixtla/statsforecast",
+    "section": "Time Series & Forecasting",
+    "subsection": null,
+    "description": "Fast statistical and econometric forecasting models.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "Nixtla/statsforecast",
+    "github": {
+      "license": "Apache-2.0",
+      "last_commit": "2026-12-23",
+      "last_release": "2026-07-16",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "arch",
+    "url": "https://github.com/bashtage/arch",
+    "section": "Time Series & Forecasting",
+    "subsection": null,
+    "description": "ARCH/GARCH volatility models and unit-root tests.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "bashtage/arch",
+    "github": {
+      "license": "NOASSERTION",
+      "last_commit": "2026-12-23",
+      "last_release": "2026-11-11",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "statsmodels",
+    "url": "https://github.com/statsmodels/statsmodels",
+    "section": "Time Series & Forecasting",
+    "subsection": null,
+    "description": "Statistical modelling and econometrics (ARIMA, regression, cointegration tests).",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "statsmodels/statsmodels",
+    "github": {
+      "license": "BSD-3-Clause",
+      "last_commit": "2026-12-23",
+      "last_release": "2026-08-27",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "Qlib",
+    "url": "https://github.com/microsoft/qlib",
+    "section": "Machine Learning & Reinforcement Learning",
+    "subsection": null,
+    "description": "Microsoft's AI-oriented quantitative investment platform. Paper: Yang et al..",
+    "barely_maintained": false,
+    "links": [
+      {
+        "text": "Yang et al.",
+        "url": "https://arxiv.org/abs/2009.11189"
+      }
+    ],
+    "repo": "microsoft/qlib",
+    "github": {
+      "license": "MIT",
+      "last_commit": "2026-12-07",
+      "last_release": "2026-10-08",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "FinRL",
+    "url": "https://github.com/AI4Finance-Foundation/FinRL",
+    "section": "Machine Learning & Reinforcement Learning",
+    "subsection": null,
+    "description": "Deep reinforcement learning framework for quantitative finance.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "AI4Finance-Foundation/FinRL",
+    "github": {
+      "license": "MIT",
+      "last_commit": "2026-12-15",
+      "last_release": "2026-03-20",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "TensorTrade",
+    "url": "https://github.com/tensortrade-org/tensortrade",
+    "section": "Machine Learning & Reinforcement Learning",
+    "subsection": null,
+    "description": "Reinforcement learning for trading, built on TensorFlow.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "tensortrade-org/tensortrade",
+    "github": {
+      "license": "Apache-2.0",
+      "last_commit": "2026-02-09",
+      "last_release": "2026-02-06",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "ml-quant-trading",
+    "url": "https://github.com/initial-d/ml-quant-trading",
+    "section": "Machine Learning & Reinforcement Learning",
+    "subsection": null,
+    "description": "PyTorch multi-factor research stack with mask-aware factor computation, ML baselines, portfolio optimization, and vectorized backtesting.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "initial-d/ml-quant-trading",
+    "github": {
+      "license": "MIT",
+      "last_commit": "2026-12-23",
+      "last_release": "2026-12-17",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "OpenBB",
+    "url": "https://github.com/openbq-org/OpenBB",
+    "section": "Machine Learning & Reinforcement Learning",
+    "subsection": null,
+    "description": "Open data platform for analysts, quants and AI agents (the project moved to the `openbq-org` organisation).",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "openbq-org/OpenBB",
+    "github": {
+      "license": "NOASSERTION",
+      "last_commit": "2026-11-29",
+      "last_release": "2026-09-30",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "NautilusTrader",
+    "url": "https://github.com/nautechsystems/nautilus_trader",
+    "section": "Backtesting & Trading Engines",
+    "subsection": null,
+    "description": "Production-grade, Rust-native, event-driven engine with a Python API; the same code runs in backtest and live.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "nautechsystems/nautilus_trader",
+    "github": {
+      "license": "LGPL-3.0",
+      "last_commit": "2026-12-23",
+      "last_release": "2026-08-02",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "Lean (QuantConnect)",
+    "url": "https://github.com/QuantConnect/Lean",
+    "section": "Backtesting & Trading Engines",
+    "subsection": null,
+    "description": "Open-source algorithmic trading engine in C# and Python; the Lean CLI runs it locally.",
+    "barely_maintained": false,
+    "links": [
+      {
+        "text": "Lean CLI",
+        "url": "https://github.com/QuantConnect/lean-cli"
+      }
+    ],
+    "repo": "QuantConnect/Lean",
+    "github": {
+      "license": "Apache-2.0",
+      "last_commit": "2026-12-23",
+      "last_release": "2017-08-08",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "VectorBT",
+    "url": "https://github.com/polakowo/vectorbt",
+    "section": "Backtesting & Trading Engines",
+    "subsection": null,
+    "description": "Fast vectorised backtesting and analysis for large parameter sweeps.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "polakowo/vectorbt",
+    "github": {
+      "license": "NOASSERTION",
+      "last_commit": "2026-12-23",
+      "last_release": "2026-11-28",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "backtesting.py",
+    "url": "https://github.com/kernc/backtesting.py",
+    "section": "Backtesting & Trading Engines",
+    "subsection": null,
+    "description": "Small, readable backtesting library (AGPL-3.0).",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "kernc/backtesting.py",
+    "github": {
+      "license": "AGPL-3.0",
+      "last_commit": "2026-08-05",
+      "last_release": null,
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "Zipline Reloaded",
+    "url": "https://github.com/stefan-jansen/zipline-reloaded",
+    "section": "Backtesting & Trading Engines",
+    "subsection": null,
+    "description": "Maintained fork of Quantopian's Zipline.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "stefan-jansen/zipline-reloaded",
+    "github": {
+      "license": "Apache-2.0",
+      "last_commit": "2026-12-23",
+      "last_release": "2026-10-25",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "Backtrader",
+    "url": "https://www.backtrader.com/",
+    "section": "Backtesting & Trading Engines",
+    "subsection": null,
+    "description": "Feature-rich Python backtesting and live-trading framework; the repository has had no commits since April 2023.",
+    "barely_maintained": true,
+    "links": [
+      {
+        "text": "repository",
+        "url": "https://github.com/mementum/backtrader"
+      }
+    ],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "bt",
+    "url": "https://github.com/pmorissette/bt",
+    "section": "Backtesting & Trading Engines",
+    "subsection": null,
+    "description": "Flexible backtesting for portfolio-level strategies.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "pmorissette/bt",
+    "github": {
+      "license": "MIT",
+      "last_commit": "2026-12-23",
+      "last_release": "2026-10-10",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "Lumibot",
+    "url": "https://github.com/Lumiwealth/lumibot",
+    "section": "Backtesting & Trading Engines",
+    "subsection": null,
+    "description": "Backtesting and live-trading framework with broker integrations and AI-agent support (GPL-3.0).",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "Lumiwealth/lumibot",
+    "github": {
+      "license": "GPL-3.0",
+      "last_commit": "2026-12-23",
+      "last_release": "2026-12-23",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "vn.py",
+    "url": "https://github.com/vnpy/vnpy",
+    "section": "Backtesting & Trading Engines",
+    "subsection": null,
+    "description": "Python framework for quantitative trading platforms (documentation mostly in Chinese).",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "vnpy/vnpy",
+    "github": {
+      "license": "MIT",
+      "last_commit": "2026-12-21",
+      "last_release": "2026-12-22",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "hftbacktest",
+    "url": "https://github.com/nkaz001/hftbacktest",
+    "section": "Backtesting & Trading Engines",
+    "subsection": null,
+    "description": "Tick-level backtesting for high-frequency and market-making strategies, with order-book and latency modelling.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "nkaz001/hftbacktest",
+    "github": {
+      "license": "MIT",
+      "last_commit": "2025-12-23",
+      "last_release": "2025-12-10",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "Hummingbot",
+    "url": "https://github.com/hummingbot/hummingbot",
+    "section": "Backtesting & Trading Engines",
+    "subsection": null,
+    "description": "Framework for market-making and arbitrage bots on crypto exchanges.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "hummingbot/hummingbot",
+    "github": {
+      "license": "Apache-2.0",
+      "last_commit": "2026-11-18",
+      "last_release": "2026-11-18",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "Freqtrade",
+    "url": "https://github.com/freqtrade/freqtrade",
+    "section": "Backtesting & Trading Engines",
+    "subsection": null,
+    "description": "Free crypto trading bot with backtesting, hyper-optimisation and ML strategy support (FreqAI).",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "freqtrade/freqtrade",
+    "github": {
+      "license": "GPL-3.0",
+      "last_commit": "2026-12-23",
+      "last_release": "2026-11-30",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "Jesse",
+    "url": "https://jesse.trade/",
+    "section": "Backtesting & Trading Engines",
+    "subsection": null,
+    "description": "Crypto trading framework for research and live trading.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "alpaca-py",
+    "url": "https://github.com/alpacahq/alpaca-py",
+    "section": "Brokers & Execution",
+    "subsection": null,
+    "description": "Official Python SDK for Alpaca (stocks, options, crypto; paper trading available).",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "alpacahq/alpaca-py",
+    "github": {
+      "license": "Apache-2.0",
+      "last_commit": "2026-12-22",
+      "last_release": "2026-11-05",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "ib_async",
+    "url": "https://github.com/ib-api-reloaded/ib_async",
+    "section": "Brokers & Execution",
+    "subsection": null,
+    "description": "Python sync/async framework for Interactive Brokers; the maintained successor of `ib_insync`.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "ib-api-reloaded/ib_async",
+    "github": {
+      "license": "BSD-2-Clause",
+      "last_commit": "2026-12-15",
+      "last_release": "2025-06-22",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "CCXT",
+    "url": "https://github.com/ccxt/ccxt",
+    "section": "Brokers & Execution",
+    "subsection": null,
+    "description": "One API for 100+ crypto exchanges, in Python, JavaScript, PHP, C# and Go.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "ccxt/ccxt",
+    "github": {
+      "license": "MIT",
+      "last_commit": "2026-12-23",
+      "last_release": "2026-12-17",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "PyPortfolioOpt",
+    "url": "https://github.com/PyPortfolio/PyPortfolioOpt",
+    "section": "Portfolio & Risk Analytics",
+    "subsection": null,
+    "description": "Efficient frontier, Black-Litterman and hierarchical risk parity.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "PyPortfolio/PyPortfolioOpt",
+    "github": {
+      "license": "MIT",
+      "last_commit": "2026-07-07",
+      "last_release": "2026-02-26",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "Riskfolio-Lib",
+    "url": "https://github.com/dcajasn/Riskfolio-Lib",
+    "section": "Portfolio & Risk Analytics",
+    "subsection": null,
+    "description": "Portfolio optimisation with many risk measures.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "dcajasn/Riskfolio-Lib",
+    "github": {
+      "license": "BSD-3-Clause",
+      "last_commit": "2026-12-22",
+      "last_release": null,
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "skfolio",
+    "url": "https://github.com/skfolio/skfolio",
+    "section": "Portfolio & Risk Analytics",
+    "subsection": null,
+    "description": "Portfolio optimisation and risk management with a scikit-learn API, including cross-validation for portfolios.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "skfolio/skfolio",
+    "github": {
+      "license": "BSD-3-Clause",
+      "last_commit": "2026-12-23",
+      "last_release": "2026-12-22",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "QuantStats",
+    "url": "https://github.com/ranaroussi/quantstats",
+    "section": "Portfolio & Risk Analytics",
+    "subsection": null,
+    "description": "Portfolio analytics and tear sheets (Sharpe, drawdowns, rolling statistics).",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "ranaroussi/quantstats",
+    "github": {
+      "license": "Apache-2.0",
+      "last_commit": "2026-11-02",
+      "last_release": "2026-09-27",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "pyfolio-reloaded",
+    "url": "https://github.com/stefan-jansen/pyfolio-reloaded",
+    "section": "Portfolio & Risk Analytics",
+    "subsection": null,
+    "description": "Maintained fork of Quantopian's performance and risk analysis library.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "stefan-jansen/pyfolio-reloaded",
+    "github": {
+      "license": "Apache-2.0",
+      "last_commit": "2026-12-22",
+      "last_release": "2026-12-02",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "empyrical-reloaded",
+    "url": "https://github.com/stefan-jansen/empyrical-reloaded",
+    "section": "Portfolio & Risk Analytics",
+    "subsection": null,
+    "description": "Maintained fork of the risk and performance metrics behind Zipline and pyfolio (Sharpe, drawdown, alpha and beta).",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "stefan-jansen/empyrical-reloaded",
+    "github": {
+      "license": "Apache-2.0",
+      "last_commit": "2026-12-23",
+      "last_release": "2026-11-16",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "alphalens-reloaded",
+    "url": "https://github.com/stefan-jansen/alphalens-reloaded",
+    "section": "Portfolio & Risk Analytics",
+    "subsection": null,
+    "description": "Maintained fork of Quantopian's tool to test whether a predictive factor carries information (quantile returns, information coefficient, turnover).",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "stefan-jansen/alphalens-reloaded",
+    "github": {
+      "license": "Apache-2.0",
+      "last_commit": "2026-12-21",
+      "last_release": "2026-10-26",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "ffn",
+    "url": "https://github.com/pmorissette/ffn",
+    "section": "Portfolio & Risk Analytics",
+    "subsection": null,
+    "description": "Financial functions for Pandas: performance statistics, drawdowns, returns and plotting.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "pmorissette/ffn",
+    "github": {
+      "license": "MIT",
+      "last_commit": "2026-12-23",
+      "last_release": "2026-10-10",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "FinanceToolkit",
+    "url": "https://github.com/JerBouma/FinanceToolkit",
+    "section": "Portfolio & Risk Analytics",
+    "subsection": null,
+    "description": "Over 1,100 financial ratios, models, performance and risk measures with every formula visible in the code; data from Financial Modeling Prep (free key: 250 requests a day, 5 years of data, US listings only) with Yahoo Finance as fallback, also usable as an MCP server (MIT).",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "JerBouma/FinanceToolkit",
+    "github": {
+      "license": "MIT",
+      "last_commit": "2026-12-21",
+      "last_release": "2026-12-17",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "QuantLib",
+    "url": "https://github.com/lballabio/QuantLib",
+    "section": "Portfolio & Risk Analytics",
+    "subsection": null,
+    "description": "The standard open-source library for pricing derivatives, curves and fixed income (C++ with Python bindings, BSD-style licence).",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "lballabio/QuantLib",
+    "github": {
+      "license": "NOASSERTION",
+      "last_commit": "2026-12-23",
+      "last_release": "2026-12-17",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "TA-Lib",
+    "url": "https://ta-lib.org/",
+    "section": "Technical Analysis",
+    "subsection": null,
+    "description": "Industry-standard indicator library in C; use the Python wrapper.",
+    "barely_maintained": false,
+    "links": [
+      {
+        "text": "Python wrapper",
+        "url": "https://github.com/TA-Lib/ta-lib-python"
+      }
+    ],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "pandas-ta-classic",
+    "url": "https://github.com/xgboosted/pandas-ta-classic",
+    "section": "Technical Analysis",
+    "subsection": null,
+    "description": "Community continuation of pandas-ta: 130+ indicators as Pandas extensions.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "xgboosted/pandas-ta-classic",
+    "github": {
+      "license": "MIT",
+      "last_commit": "2026-12-23",
+      "last_release": "2026-10-28",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "ta",
+    "url": "https://github.com/bukosabino/ta",
+    "section": "Technical Analysis",
+    "subsection": null,
+    "description": "Technical analysis indicators for Pandas, pure Python.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "bukosabino/ta",
+    "github": {
+      "license": "MIT",
+      "last_commit": "2026-03-18",
+      "last_release": null,
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "yfinance",
+    "url": "https://github.com/ranaroussi/yfinance",
+    "section": "Data Sources & APIs",
+    "subsection": "Market Data",
+    "description": "Free historical and delayed market data from Yahoo Finance. Not an official API; check Yahoo's terms for your use.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "ranaroussi/yfinance",
+    "github": {
+      "license": "Apache-2.0",
+      "last_commit": "2026-12-17",
+      "last_release": "2026-12-17",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "AKShare",
+    "url": "https://github.com/akfamily/akshare",
+    "section": "Data Sources & APIs",
+    "subsection": "Market Data",
+    "description": "Python library with one-call functions for free public financial data, mostly Chinese markets (A-shares and more) plus some US stocks. Documentation in Chinese; its README warns that interfaces can be removed when a source changes.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "akfamily/akshare",
+    "github": {
+      "license": "MIT",
+      "last_commit": "2026-12-23",
+      "last_release": "2026-12-23",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "Alpaca Market Data",
+    "url": "https://alpaca.markets/data",
+    "section": "Data Sources & APIs",
+    "subsection": "Market Data",
+    "description": "Stock, options and crypto data with a free tier.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "Databento",
+    "url": "https://databento.com/",
+    "section": "Data Sources & APIs",
+    "subsection": "Market Data",
+    "description": "Institutional-grade tick and order-book data, pay per use.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "Massive (formerly Polygon.io)",
+    "url": "https://massive.com/",
+    "section": "Data Sources & APIs",
+    "subsection": "Market Data",
+    "description": "Real-time and historical data for stocks, options, forex and crypto.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "Alpha Vantage",
+    "url": "https://www.alphavantage.co/",
+    "section": "Data Sources & APIs",
+    "subsection": "Market Data",
+    "description": "Free API for stocks, forex and crypto.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "Finnhub",
+    "url": "https://finnhub.io/",
+    "section": "Data Sources & APIs",
+    "subsection": "Market Data",
+    "description": "Real-time stock, forex and crypto data with news and sentiment.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "Financial Modeling Prep",
+    "url": "https://financialmodelingprep.com/",
+    "section": "Data Sources & APIs",
+    "subsection": "Market Data",
+    "description": "Financial statements, ratios and market data.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "Nasdaq Data Link (formerly Quandl)",
+    "url": "https://data.nasdaq.com/",
+    "section": "Data Sources & APIs",
+    "subsection": "Market Data",
+    "description": "Financial and economic datasets.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "Tiingo",
+    "url": "https://www.tiingo.com/",
+    "section": "Data Sources & APIs",
+    "subsection": "Market Data",
+    "description": "End-of-day and IEX real-time stock data.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "EODHD",
+    "url": "https://eodhd.com/",
+    "section": "Data Sources & APIs",
+    "subsection": "Market Data",
+    "description": "End-of-day historical data for 70+ exchanges.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "SEC EDGAR",
+    "url": "https://www.sec.gov/edgar",
+    "section": "Data Sources & APIs",
+    "subsection": "Filings & Macro",
+    "description": "Official US filings (10-K, 8-K, 13F, insider forms); free, send a descriptive User-Agent.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "edgartools",
+    "url": "https://github.com/dgunning/edgartools",
+    "section": "Data Sources & APIs",
+    "subsection": "Filings & Macro",
+    "description": "Python library for SEC filings, XBRL financials and insider/13F data.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "dgunning/edgartools",
+    "github": {
+      "license": "MIT",
+      "last_commit": "2026-12-23",
+      "last_release": "2026-12-17",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "FRED",
+    "url": "https://fred.stlouisfed.org/",
+    "section": "Data Sources & APIs",
+    "subsection": "Filings & Macro",
+    "description": "800,000+ US and international economic time series from the St. Louis Fed (free API key).",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "ECB Data Portal",
+    "url": "https://data.ecb.europa.eu/",
+    "section": "Data Sources & APIs",
+    "subsection": "Filings & Macro",
+    "description": "Euro-area rates, exchange rates, monetary and banking statistics.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "Eurostat",
+    "url": "https://ec.europa.eu/eurostat",
+    "section": "Data Sources & APIs",
+    "subsection": "Filings & Macro",
+    "description": "Official EU statistics on economy, prices and labour.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "Wiener Börse",
+    "url": "https://www.wienerborse.at/",
+    "section": "Data Sources & APIs",
+    "subsection": "Austria",
+    "description": "The Vienna Stock Exchange: ATX and prime market data, issuer information.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "OeNB statistics",
+    "url": "https://www.oenb.at/",
+    "section": "Data Sources & APIs",
+    "subsection": "Austria",
+    "description": "Austrian National Bank: interest rates, balance of payments, banking and financial-stability data.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "Statistik Austria Open Data",
+    "url": "https://data.statistik.gv.at/",
+    "section": "Data Sources & APIs",
+    "subsection": "Austria",
+    "description": "Official Austrian statistics as open data (CC BY 4.0).",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "data.gv.at",
+    "url": "https://www.data.gv.at/",
+    "section": "Data Sources & APIs",
+    "subsection": "Austria",
+    "description": "Austria's open government data portal.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "Ken French Data Library",
+    "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html",
+    "section": "Data Sources & APIs",
+    "subsection": "Academic datasets",
+    "description": "Fama-French factors, industry portfolios and breakpoints, free to download. The usual benchmark for factor research.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "Open Source Asset Pricing",
+    "url": "https://www.openassetpricing.com/",
+    "section": "Data Sources & APIs",
+    "subsection": "Academic datasets",
+    "description": "Chen and Zimmermann's reproducible set of 200+ published return predictors (code: CrossSection, GPL-2.0). Useful to see how many of them survive.",
+    "barely_maintained": false,
+    "links": [
+      {
+        "text": "CrossSection",
+        "url": "https://github.com/OpenSourceAP/CrossSection"
+      }
+    ],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "BIS Data Portal",
+    "url": "https://data.bis.org/",
+    "section": "Data Sources & APIs",
+    "subsection": "Academic datasets",
+    "description": "Bank for International Settlements statistics: credit, exchange rates, property prices, derivatives turnover.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "CFTC Commitments of Traders",
+    "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+    "section": "Data Sources & APIs",
+    "subsection": "Academic datasets",
+    "description": "Weekly futures positioning of large speculators and commercial hedgers; free, published on Fridays for Tuesday.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "U.S. Treasury Fiscal Data",
+    "url": "https://fiscaldata.treasury.gov/",
+    "section": "Data Sources & APIs",
+    "subsection": "Academic datasets",
+    "description": "Debt, auctions and interest-rate data from the US Treasury, with an open API.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "NeuPortal Forecast Ledger",
+    "url": "https://doi.org/10.5281/zenodo.24051884",
+    "section": "Data Sources & APIs",
+    "subsection": "Academic datasets",
+    "description": "About 7,400 resolved AI model forecasts on Polymarket questions, each SHA-256-hashed and timestamped into Bitcoin (OpenTimestamps) before publication and Brier-scored against the market price; CC BY 4.0 (proof files: experiment-proofs).",
+    "barely_maintained": false,
+    "links": [
+      {
+        "text": "experiment-proofs",
+        "url": "https://github.com/neuportalai-ui/experiment-proofs"
+      }
+    ],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "Quiver Quantitative",
+    "url": "https://www.quiverquant.com/",
+    "section": "Data Sources & APIs",
+    "subsection": "Alternative Data",
+    "description": "Congressional trading, lobbying, insider trades and more.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "AlphaYou",
+    "url": "https://alphayou.net",
+    "section": "Data Sources & APIs",
+    "subsection": "Alternative Data",
+    "description": "Congress, insider, 13F fund and public Hyperliquid trader data with links to original filings, also as an MCP server and Claude/ChatGPT connector; free tier (free API/MCP key, 100 request units a day), paid plans for more.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "StockTwits",
+    "url": "https://stocktwits.com/",
+    "section": "Data Sources & APIs",
+    "subsection": "Alternative Data",
+    "description": "Social sentiment from the StockTwits community.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "Reddit API",
+    "url": "https://www.reddit.com/dev/api/",
+    "section": "Data Sources & APIs",
+    "subsection": "Alternative Data",
+    "description": "Access finance subreddits such as r/wallstreetbets; mind the API terms and rate limits.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "Google Trends",
+    "url": "https://trends.google.com/trends/",
+    "section": "Data Sources & APIs",
+    "subsection": "Alternative Data",
+    "description": "Search interest as a market signal.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "CCXT",
+    "url": "https://github.com/ccxt/ccxt",
+    "section": "Data Sources & APIs",
+    "subsection": "Crypto Data",
+    "description": "Unified exchange API (see above).",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "ccxt/ccxt",
+    "github": {
+      "license": "MIT",
+      "last_commit": "2026-12-23",
+      "last_release": "2026-12-17",
+      "archived": false,
+      "checked": "2026-12-23"
+    }
+  },
+  {
+    "name": "CoinGecko",
+    "url": "https://www.coingecko.com/en/api",
+    "section": "Data Sources & APIs",
+    "subsection": "Crypto Data",
+    "description": "Crypto market data API with a free tier.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "CoinMarketCap",
+    "url": "https://coinmarketcap.com/api/",
+    "section": "Data Sources & APIs",
+    "subsection": "Crypto Data",
+    "description": "Crypto market data and rankings.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "Blockworks API (formerly Messari)",
+    "url": "https://docs.blockworks.com/",
+    "section": "Data Sources & APIs",
+    "subsection": "Crypto Data",
+    "description": "Crypto asset data, metrics and research. messari.io now redirects to Blockworks; the legacy Messari API is in maintenance mode and new data ships only on the Blockworks API.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "Glassnode",
+    "url": "https://glassnode.com/",
+    "section": "Data Sources & APIs",
+    "subsection": "Crypto Data",
+    "description": "On-chain market intelligence.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "Deep Learning for Financial Applications: A Survey",
+    "url": "https://arxiv.org/abs/2002.05786",
+    "section": "Research Papers",
+    "subsection": "Foundations",
+    "description": "Ozbayoglu et al. (2020).",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "Empirical Asset Pricing via Machine Learning",
+    "url": "https://doi.org/10.1093/rfs/hhaa009",
+    "section": "Research Papers",
+    "subsection": "Foundations",
+    "description": "Gu, Kelly & Xiu, Review of Financial Studies (2020). How much ML adds to return prediction, tested on a large cross-section.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "Advances in Financial Machine Learning",
+    "url": "https://www.wiley.com/en-us/Advances+in+Financial+Machine+Learning-p-9781119482086",
+    "section": "Research Papers",
+    "subsection": "Foundations",
+    "description": "Marcos López de Prado (2018).",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "BloombergGPT: A Large Language Model for Finance",
+    "url": "https://arxiv.org/abs/2303.17564",
+    "section": "Research Papers",
+    "subsection": "LLMs & Agents",
+    "description": "Wu et al. (2023).",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "FinGPT: Open-Source Financial Large Language Models",
+    "url": "https://arxiv.org/abs/2306.06031",
+    "section": "Research Papers",
+    "subsection": "LLMs & Agents",
+    "description": "Yang et al. (2023).",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "FinRobot: An Open-Source AI Agent Platform for Financial Applications",
+    "url": "https://arxiv.org/abs/2405.14767",
+    "section": "Research Papers",
+    "subsection": "LLMs & Agents",
+    "description": "Yang et al. (2024).",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
+    "url": "https://arxiv.org/abs/2412.20138",
+    "section": "Research Papers",
+    "subsection": "LLMs & Agents",
+    "description": "Xiao et al. (2024).",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "Can ChatGPT Forecast Stock Price Movements?",
+    "url": "https://arxiv.org/abs/2304.07619",
+    "section": "Research Papers",
+    "subsection": "LLMs & Agents",
+    "description": "Lopez-Lira & Tang (2023). News-based LLM signals; read together with the look-ahead warnings in Pitfalls.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "FinanceBench: A New Benchmark for Financial Question Answering",
+    "url": "https://arxiv.org/abs/2311.11944",
+    "section": "Research Papers",
+    "subsection": "LLMs & Agents",
+    "description": "Islam et al. (2023).",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "FinBen: A Holistic Financial Benchmark for Large Language Models",
+    "url": "https://arxiv.org/abs/2402.12659",
+    "section": "Research Papers",
+    "subsection": "LLMs & Agents",
+    "description": "Xie et al. (2024); code: FinBen (MIT).",
+    "barely_maintained": false,
+    "links": [
+      {
+        "text": "FinBen",
+        "url": "https://github.com/The-FinAI/FinBen"
+      }
+    ],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "Chronos: Learning the Language of Time Series",
+    "url": "https://arxiv.org/abs/2403.07815",
+    "section": "Research Papers",
+    "subsection": "Time-Series Foundation Models",
+    "description": "Ansari et al. (2024).",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "A decoder-only foundation model for time-series forecasting",
+    "url": "https://arxiv.org/abs/2310.10688",
+    "section": "Research Papers",
+    "subsection": "Time-Series Foundation Models",
+    "description": "Das et al. (2023), TimesFM.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "Kronos: A Foundation Model for the Language of Financial Markets",
+    "url": "https://arxiv.org/abs/2508.02739",
+    "section": "Research Papers",
+    "subsection": "Time-Series Foundation Models",
+    "description": "Shi et al. (2025).",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "Deep Reinforcement Learning for Automated Stock Trading",
+    "url": "https://arxiv.org/abs/2007.12927",
+    "section": "Research Papers",
+    "subsection": "Reinforcement Learning",
+    "description": "Yang et al. (2020), the FinRL paper.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "A Deep Reinforcement Learning Framework for the Financial Portfolio Management Problem",
+    "url": "https://arxiv.org/abs/1706.10059",
+    "section": "Research Papers",
+    "subsection": "Reinforcement Learning",
+    "description": "Jiang et al. (2017).",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "Model-based Reinforcement Learning for Predictions and Control for Limit Order Books",
+    "url": "https://arxiv.org/abs/1910.03743",
+    "section": "Research Papers",
+    "subsection": "Reinforcement Learning",
+    "description": "Wei et al. (2019).",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "FinBERT: Financial Sentiment Analysis with Pre-Trained Language Models",
+    "url": "https://arxiv.org/abs/1908.10063",
+    "section": "Research Papers",
+    "subsection": "NLP & Sentiment",
+    "description": "Araci (2019).",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "Textual Analysis in Finance",
+    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2984066",
+    "section": "Research Papers",
+    "subsection": "NLP & Sentiment",
+    "description": "Loughran & McDonald; survey of text-based methods.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "Stock Movement Prediction from Tweets and Historical Prices",
+    "url": "https://aclanthology.org/P18-1183/",
+    "section": "Research Papers",
+    "subsection": "NLP & Sentiment",
+    "description": "Xu & Cohen, ACL (2018).",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "DeepLOB: Deep Convolutional Neural Networks for Limit Order Books",
+    "url": "https://arxiv.org/abs/1808.03668",
+    "section": "Research Papers",
+    "subsection": "Market Microstructure",
+    "description": "Zhang, Zohren & Roberts (2018).",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "High-Frequency Trading: A Practical Guide to Algorithmic Strategies",
+    "url": "https://www.wiley.com/en-us/High+Frequency+Trading%3A+A+Practical+Guide+to+Algorithmic+Strategies+and+Trading+Systems%2C+2nd+Edition-p-9781118343500",
+    "section": "Research Papers",
+    "subsection": "Market Microstructure",
+    "description": "Aldridge (2013).",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "The Probability of Backtest Overfitting",
+    "url": "https://doi.org/10.21314/JCF.2016.322",
+    "section": "Pitfalls: backtests that lie",
+    "subsection": null,
+    "description": "Bailey, Borwein, López de Prado & Zhu (2016). How many trials you ran matters as much as the result.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "Pseudo-Mathematics and Financial Charlatanism",
+    "url": "https://doi.org/10.1090/noti1105",
+    "section": "Pitfalls: backtests that lie",
+    "subsection": null,
+    "description": "Bailey, Borwein, López de Prado & Zhu, Notices of the AMS (2014). How many strategy variants you can try before a short backtest finds a good-looking one by luck.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "...and the Cross-Section of Expected Returns",
+    "url": "https://doi.org/10.1093/rfs/hhv059",
+    "section": "Pitfalls: backtests that lie",
+    "subsection": null,
+    "description": "Harvey, Liu & Zhu, Review of Financial Studies (2016). With hundreds of factors tried, the bar for a new one must be higher (t above 3).",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "Is There a Replication Crisis in Finance?",
+    "url": "https://doi.org/10.1111/jofi.13249",
+    "section": "Pitfalls: backtests that lie",
+    "subsection": null,
+    "description": "Jensen, Kelly & Pedersen, Journal of Finance (2023). Testing 153 factors the same way, most replicate, and the evidence clusters in a few themes.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "A Backtesting Protocol in the Era of Machine Learning",
+    "url": "https://doi.org/10.3905/jfds.2019.1.064",
+    "section": "Pitfalls: backtests that lie",
+    "subsection": null,
+    "description": "Arnott, Harvey & Markowitz, Journal of Financial Data Science (2019). A checklist for researchers.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "The Deflated Sharpe Ratio",
+    "url": "https://doi.org/10.3905/jpm.2014.40.5.094",
+    "section": "Pitfalls: backtests that lie",
+    "subsection": null,
+    "description": "Bailey & López de Prado (2014). Corrects the Sharpe ratio for selection bias, overfitting and non-normal returns.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "Advances in Financial Machine Learning",
+    "url": "https://www.wiley.com/en-us/Advances+in+Financial+Machine+Learning-p-9781119482086",
+    "section": "Courses & Books",
+    "subsection": "Books",
+    "description": "Marcos López de Prado. The reference for ML in quant finance.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "Machine Learning for Algorithmic Trading",
+    "url": "https://www.packtpub.com/product/machine-learning-for-algorithmic-trading-second-edition/9781839217715",
+    "section": "Courses & Books",
+    "subsection": "Books",
+    "description": "Stefan Jansen. Hands-on ML for trading with Python. The code for the 3rd edition (27 chapters, nine case studies, MIT) is free on GitHub; the 2nd edition's code is on its `second-edition` branch.",
+    "barely_maintained": false,
+    "links": [
+      {
+        "text": "code for the 3rd edition",
+        "url": "https://github.com/stefan-jansen/machine-learning-for-trading"
+      }
+    ],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "Quantitative Trading",
+    "url": "https://www.wiley.com/en-us/Quantitative+Trading%3A+How+to+Build+Your+Own+Algorithmic+Trading+Business%2C+2nd+Edition-p-9781119800064",
+    "section": "Courses & Books",
+    "subsection": "Books",
+    "description": "Ernest Chan. From idea to a running strategy.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "Python for Finance",
+    "url": "https://www.oreilly.com/library/view/python-for-finance/9781492024323/",
+    "section": "Courses & Books",
+    "subsection": "Books",
+    "description": "Yves Hilpisch. Computational finance with Python.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "Trading and Exchanges",
+    "url": "https://openlibrary.org/isbn/9780195144703",
+    "section": "Courses & Books",
+    "subsection": "Books",
+    "description": "Larry Harris. Market microstructure fundamentals.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "Inside the Black Box",
+    "url": "https://openlibrary.org/isbn/9781118362419",
+    "section": "Courses & Books",
+    "subsection": "Books",
+    "description": "Rishi Narang. How quantitative and high-frequency trading works.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "The Man Who Solved the Market",
+    "url": "https://www.penguinrandomhouse.com/books/557025/the-man-who-solved-the-market-by-gregory-zuckerman/",
+    "section": "Courses & Books",
+    "subsection": "Books",
+    "description": "Gregory Zuckerman. Jim Simons and Renaissance Technologies.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "Machine Learning for Trading — Georgia Tech",
+    "url": "https://lucylabs.gatech.edu/ml4t/",
+    "section": "Courses & Books",
+    "subsection": "Online Courses",
+    "description": "Tucker Balch's course material, free.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "QuantConnect Learning",
+    "url": "https://www.quantconnect.com/learning",
+    "section": "Courses & Books",
+    "subsection": "Online Courses",
+    "description": "Free, interactive algorithmic-trading tutorials.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "Investment Management with Python and Machine Learning — EDHEC / Coursera",
+    "url": "https://www.coursera.org/specializations/investment-management-python-machine-learning",
+    "section": "Courses & Books",
+    "subsection": "Online Courses",
+    "description": "Four courses on portfolio construction, machine learning and alternative data for asset management, taught in Python.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "Financial Engineering and Risk Management — Columbia / Coursera",
+    "url": "https://www.coursera.org/specializations/financialengineering",
+    "section": "Courses & Books",
+    "subsection": "Online Courses",
+    "description": "Solid quantitative foundations.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "r/algotrading",
+    "url": "https://www.reddit.com/r/algotrading/",
+    "section": "Community & Blogs",
+    "subsection": "Communities",
+    "description": "Algorithmic trading community on Reddit.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "r/quant",
+    "url": "https://www.reddit.com/r/quant/",
+    "section": "Community & Blogs",
+    "subsection": "Communities",
+    "description": "Quantitative finance discussions.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "QuantConnect Forum",
+    "url": "https://www.quantconnect.com/forum",
+    "section": "Community & Blogs",
+    "subsection": "Communities",
+    "description": "Algo-trading community and code sharing.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "Quantocracy",
+    "url": "https://quantocracy.com/",
+    "section": "Community & Blogs",
+    "subsection": "Communities",
+    "description": "Aggregator of quant blog posts.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "AI4Finance Discord",
+    "url": "https://discord.gg/trsr8SXpW5",
+    "section": "Community & Blogs",
+    "subsection": "Communities",
+    "description": "Community around FinRL and AI finance.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "QuantInsti Blog",
+    "url": "https://blog.quantinsti.com/",
+    "section": "Community & Blogs",
+    "subsection": "Blogs & Newsletters",
+    "description": "Algorithmic and quantitative trading education.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "Robot Wealth",
+    "url": "https://robotwealth.com/blog/",
+    "section": "Community & Blogs",
+    "subsection": "Blogs & Newsletters",
+    "description": "Systematic trading research and insights.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "Flirting with Models (Newfound Research)",
+    "url": "https://blog.thinknewfound.com/",
+    "section": "Community & Blogs",
+    "subsection": "Blogs & Newsletters",
+    "description": "Quantitative portfolio research.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "Quantpedia",
+    "url": "https://quantpedia.com/",
+    "section": "Community & Blogs",
+    "subsection": "Blogs & Newsletters",
+    "description": "Database of trading strategies with academic references.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "Part Time Larry",
+    "url": "https://www.youtube.com/@parttimelarry",
+    "section": "Community & Blogs",
+    "subsection": "YouTube",
+    "description": "Python trading bots and APIs.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "Algovibes",
+    "url": "https://www.youtube.com/@Algovibes",
+    "section": "Community & Blogs",
+    "subsection": "YouTube",
+    "description": "Algorithmic trading tutorials.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
+    "name": "CodeTrading",
+    "url": "https://www.youtube.com/@CodeTrading",
+    "section": "Community & Blogs",
+    "subsection": "YouTube",
+    "description": "Python trading automation.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  }
+]

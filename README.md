@@ -4,6 +4,8 @@
 
 Every project listed here was checked for existence and recent activity on **2026-11-05**; dead and archived projects were removed. Links are re-checked automatically (see [CONTRIBUTING.md](CONTRIBUTING.md)). Anything marked ⚠️ still works but is barely maintained.
 
+The list is also available as data: [data/list.json](data/list.json) has every entry with its section, description and links, plus licence, last commit and last release for GitHub repositories ([fields](CONTRIBUTING.md#the-data-file)).
+
 > **Not financial advice.** Software and papers in this list are for research and education. Most published strategies stop working once costs, slippage and overfitting are accounted for. Read [Pitfalls: backtests that lie](#pitfalls-backtests-that-lie) before you trade real money.
 
 ## Start here
