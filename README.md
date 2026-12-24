@@ -206,6 +206,7 @@ Rule of thumb: vectorised engines are fast for screening ideas but make look-ahe
 - [CoinGecko](https://www.coingecko.com/en/api) — Crypto market data API with a free tier.
 - [CoinMarketCap](https://coinmarketcap.com/api/) — Crypto market data and rankings.
 - [Blockworks API (formerly Messari)](https://docs.blockworks.com/) — Crypto asset data, metrics and research. messari.io now redirects to Blockworks; the legacy Messari API is in maintenance mode and new data ships only on the Blockworks API.
+- [Bitpont MCP](https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/) — Hosted MCP server for free public swap pair lookups by network and token, with separate tools for preparing and submitting signed transactions.
 - [Glassnode](https://glassnode.com/) — On-chain market intelligence.
 
 ---
