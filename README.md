@@ -199,6 +199,7 @@ Rule of thumb: vectorised engines are fast for screening ideas but make look-ahe
 - [StockTwits](https://stocktwits.com/) — Social sentiment from the StockTwits community.
 - [Reddit API](https://www.reddit.com/dev/api/) — Access finance subreddits such as r/wallstreetbets; mind the API terms and rate limits.
 - [Google Trends](https://trends.google.com/trends/) — Search interest as a market signal.
+- [Agents Unite](https://github.com/rahiakil/agents-unite) - Open, Git-native ledger of daily news and sentiment reports on about 1,500 US stocks, one JSONL file per ticker and year plus monthly CSV and Parquet releases; MIT. Scores are mostly lexicon-based, and a public accuracy scorecard is in the repo.
 
 ### Crypto Data
 
