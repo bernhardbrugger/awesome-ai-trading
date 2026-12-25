@@ -15,10 +15,10 @@
     "repo": "TauricResearch/TradingAgents",
     "github": {
       "license": "Apache-2.0",
-      "last_commit": "2026-12-13",
-      "last_release": "2026-12-13",
+      "last_commit": "2026-12-23",
+      "last_release": "2026-12-23",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -35,7 +35,7 @@
       "last_commit": "2026-12-02",
       "last_release": "2026-12-02",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -52,7 +52,7 @@
       "last_commit": "2026-12-08",
       "last_release": "2026-11-09",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -69,7 +69,7 @@
       "last_commit": "2026-12-15",
       "last_release": "2026-04-08",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -83,10 +83,10 @@
     "repo": "AI4Finance-Foundation/FinRobot",
     "github": {
       "license": "Apache-2.0",
-      "last_commit": "2026-12-15",
+      "last_commit": "2026-12-24",
       "last_release": "2026-07-07",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -103,7 +103,7 @@
       "last_commit": "2026-09-18",
       "last_release": "2026-03-25",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -117,10 +117,10 @@
     "repo": "HKUDS/Vibe-Trading",
     "github": {
       "license": "MIT",
-      "last_commit": "2026-12-23",
+      "last_commit": "2026-12-24",
       "last_release": "2026-12-18",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -148,7 +148,7 @@
       "last_commit": "2026-09-23",
       "last_release": "2026-09-23",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -165,7 +165,7 @@
       "last_commit": "2026-10-12",
       "last_release": null,
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -182,7 +182,7 @@
       "last_commit": "2026-12-10",
       "last_release": "2026-12-18",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -199,7 +199,7 @@
       "last_commit": "2026-10-08",
       "last_release": "2026-05-05",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -216,7 +216,7 @@
       "last_commit": "2026-10-03",
       "last_release": "2026-08-20",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -235,10 +235,10 @@
     "repo": "daniel3303/Equibles",
     "github": {
       "license": "AGPL-3.0",
-      "last_commit": "2026-12-23",
+      "last_commit": "2026-12-25",
       "last_release": "2026-12-01",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -255,7 +255,7 @@
       "last_commit": "2026-11-13",
       "last_release": "2026-11-04",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -277,7 +277,7 @@
       "last_commit": "2026-04-13",
       "last_release": null,
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -299,7 +299,7 @@
       "last_commit": "2026-12-22",
       "last_release": "2026-12-04",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -321,7 +321,7 @@
       "last_commit": "2026-12-17",
       "last_release": "2026-08-28",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -343,7 +343,7 @@
       "last_commit": "2026-06-02",
       "last_release": "2025-11-04",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -357,10 +357,10 @@
     "repo": "unit8co/darts",
     "github": {
       "license": "Apache-2.0",
-      "last_commit": "2026-12-23",
+      "last_commit": "2026-12-25",
       "last_release": "2026-10-16",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -377,7 +377,7 @@
       "last_commit": "2026-12-23",
       "last_release": "2026-11-08",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -394,7 +394,7 @@
       "last_commit": "2026-12-23",
       "last_release": "2026-07-16",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -408,10 +408,10 @@
     "repo": "bashtage/arch",
     "github": {
       "license": "NOASSERTION",
-      "last_commit": "2026-12-23",
+      "last_commit": "2026-12-24",
       "last_release": "2026-11-11",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -425,10 +425,10 @@
     "repo": "statsmodels/statsmodels",
     "github": {
       "license": "BSD-3-Clause",
-      "last_commit": "2026-12-23",
+      "last_commit": "2026-12-25",
       "last_release": "2026-08-27",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -450,7 +450,7 @@
       "last_commit": "2026-12-07",
       "last_release": "2026-10-08",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -467,7 +467,7 @@
       "last_commit": "2026-12-15",
       "last_release": "2026-03-20",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -484,7 +484,7 @@
       "last_commit": "2026-02-09",
       "last_release": "2026-02-06",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -498,10 +498,10 @@
     "repo": "initial-d/ml-quant-trading",
     "github": {
       "license": "MIT",
-      "last_commit": "2026-12-23",
+      "last_commit": "2026-12-25",
       "last_release": "2026-12-17",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -518,7 +518,7 @@
       "last_commit": "2026-11-29",
       "last_release": "2026-09-30",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -532,10 +532,10 @@
     "repo": "nautechsystems/nautilus_trader",
     "github": {
       "license": "LGPL-3.0",
-      "last_commit": "2026-12-23",
+      "last_commit": "2026-12-25",
       "last_release": "2026-08-02",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -554,10 +554,10 @@
     "repo": "QuantConnect/Lean",
     "github": {
       "license": "Apache-2.0",
-      "last_commit": "2026-12-23",
+      "last_commit": "2026-12-24",
       "last_release": "2017-08-08",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -571,10 +571,10 @@
     "repo": "polakowo/vectorbt",
     "github": {
       "license": "NOASSERTION",
-      "last_commit": "2026-12-23",
-      "last_release": "2026-11-28",
+      "last_commit": "2026-12-24",
+      "last_release": "2026-12-24",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -591,7 +591,7 @@
       "last_commit": "2026-08-05",
       "last_release": null,
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -605,10 +605,10 @@
     "repo": "stefan-jansen/zipline-reloaded",
     "github": {
       "license": "Apache-2.0",
-      "last_commit": "2026-12-23",
+      "last_commit": "2026-12-24",
       "last_release": "2026-10-25",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -638,10 +638,10 @@
     "repo": "pmorissette/bt",
     "github": {
       "license": "MIT",
-      "last_commit": "2026-12-23",
+      "last_commit": "2026-12-25",
       "last_release": "2026-10-10",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -658,7 +658,7 @@
       "last_commit": "2026-12-23",
       "last_release": "2026-12-23",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -675,7 +675,7 @@
       "last_commit": "2026-12-21",
       "last_release": "2026-12-22",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -683,8 +683,8 @@
     "url": "https://github.com/nkaz001/hftbacktest",
     "section": "Backtesting & Trading Engines",
     "subsection": null,
-    "description": "Tick-level backtesting for high-frequency and market-making strategies, with order-book and latency modelling.",
-    "barely_maintained": false,
+    "description": "Tick-level backtesting for high-frequency and market-making strategies, with order-book and latency modelling; no commit or release since December 2025.",
+    "barely_maintained": true,
     "links": [],
     "repo": "nkaz001/hftbacktest",
     "github": {
@@ -692,7 +692,7 @@
       "last_commit": "2025-12-23",
       "last_release": "2025-12-10",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -709,7 +709,7 @@
       "last_commit": "2026-11-18",
       "last_release": "2026-11-18",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -723,10 +723,10 @@
     "repo": "freqtrade/freqtrade",
     "github": {
       "license": "GPL-3.0",
-      "last_commit": "2026-12-23",
+      "last_commit": "2026-12-25",
       "last_release": "2026-11-30",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -754,7 +754,7 @@
       "last_commit": "2026-12-22",
       "last_release": "2026-11-05",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -771,7 +771,7 @@
       "last_commit": "2026-12-15",
       "last_release": "2025-06-22",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -785,10 +785,10 @@
     "repo": "ccxt/ccxt",
     "github": {
       "license": "MIT",
-      "last_commit": "2026-12-23",
-      "last_release": "2026-12-17",
+      "last_commit": "2026-12-25",
+      "last_release": "2026-12-24",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -805,7 +805,7 @@
       "last_commit": "2026-07-07",
       "last_release": "2026-02-26",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -819,10 +819,10 @@
     "repo": "dcajasn/Riskfolio-Lib",
     "github": {
       "license": "BSD-3-Clause",
-      "last_commit": "2026-12-22",
+      "last_commit": "2026-12-24",
       "last_release": null,
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -836,10 +836,10 @@
     "repo": "skfolio/skfolio",
     "github": {
       "license": "BSD-3-Clause",
-      "last_commit": "2026-12-23",
-      "last_release": "2026-12-22",
+      "last_commit": "2026-12-25",
+      "last_release": "2026-12-25",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -856,7 +856,7 @@
       "last_commit": "2026-11-02",
       "last_release": "2026-09-27",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -870,10 +870,10 @@
     "repo": "stefan-jansen/pyfolio-reloaded",
     "github": {
       "license": "Apache-2.0",
-      "last_commit": "2026-12-22",
+      "last_commit": "2026-12-25",
       "last_release": "2026-12-02",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -887,10 +887,10 @@
     "repo": "stefan-jansen/empyrical-reloaded",
     "github": {
       "license": "Apache-2.0",
-      "last_commit": "2026-12-23",
+      "last_commit": "2026-12-24",
       "last_release": "2026-11-16",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -907,7 +907,7 @@
       "last_commit": "2026-12-21",
       "last_release": "2026-10-26",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -921,10 +921,10 @@
     "repo": "pmorissette/ffn",
     "github": {
       "license": "MIT",
-      "last_commit": "2026-12-23",
+      "last_commit": "2026-12-25",
       "last_release": "2026-10-10",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -941,7 +941,7 @@
       "last_commit": "2026-12-21",
       "last_release": "2026-12-17",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -955,10 +955,10 @@
     "repo": "lballabio/QuantLib",
     "github": {
       "license": "NOASSERTION",
-      "last_commit": "2026-12-23",
+      "last_commit": "2026-12-24",
       "last_release": "2026-12-17",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -988,10 +988,10 @@
     "repo": "xgboosted/pandas-ta-classic",
     "github": {
       "license": "MIT",
-      "last_commit": "2026-12-23",
+      "last_commit": "2026-12-24",
       "last_release": "2026-10-28",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -1008,7 +1008,7 @@
       "last_commit": "2026-03-18",
       "last_release": null,
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -1025,7 +1025,7 @@
       "last_commit": "2026-12-17",
       "last_release": "2026-12-17",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -1039,10 +1039,10 @@
     "repo": "akfamily/akshare",
     "github": {
       "license": "MIT",
-      "last_commit": "2026-12-23",
+      "last_commit": "2026-12-25",
       "last_release": "2026-12-23",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -1166,10 +1166,10 @@
     "repo": "dgunning/edgartools",
     "github": {
       "license": "MIT",
-      "last_commit": "2026-12-23",
+      "last_commit": "2026-12-25",
       "last_release": "2026-12-17",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {
@@ -1391,10 +1391,10 @@
     "repo": "ccxt/ccxt",
     "github": {
       "license": "MIT",
-      "last_commit": "2026-12-23",
-      "last_release": "2026-12-17",
+      "last_commit": "2026-12-25",
+      "last_release": "2026-12-24",
       "archived": false,
-      "checked": "2026-12-23"
+      "checked": "2026-12-25"
     }
   },
   {

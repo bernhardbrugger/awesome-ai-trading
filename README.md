@@ -97,7 +97,7 @@ Few finance MCP servers are mature yet; the list stays short on purpose. Servers
 - [bt](https://github.com/pmorissette/bt) — Flexible backtesting for portfolio-level strategies.
 - [Lumibot](https://github.com/Lumiwealth/lumibot) — Backtesting and live-trading framework with broker integrations and AI-agent support (GPL-3.0).
 - [vn.py](https://github.com/vnpy/vnpy) — Python framework for quantitative trading platforms (documentation mostly in Chinese).
-- [hftbacktest](https://github.com/nkaz001/hftbacktest) — Tick-level backtesting for high-frequency and market-making strategies, with order-book and latency modelling.
+- [hftbacktest](https://github.com/nkaz001/hftbacktest) ⚠️ — Tick-level backtesting for high-frequency and market-making strategies, with order-book and latency modelling; no commit or release since December 2025.
 - [Hummingbot](https://github.com/hummingbot/hummingbot) — Framework for market-making and arbitrage bots on crypto exchanges.
 - [Freqtrade](https://github.com/freqtrade/freqtrade) — Free crypto trading bot with backtesting, hyper-optimisation and ML strategy support (FreqAI).
 - [Jesse](https://jesse.trade/) — Crypto trading framework for research and live trading.
