@@ -49,6 +49,18 @@ Each entry has `name`, `url`, `section`, `subsection`, `description`, `barely_ma
 - `license`: what GitHub detects. `NOASSERTION` means there is a licence file GitHub cannot name (often extra terms), `null` means none was found; read the repository in both cases.
 - `last_commit` (default branch), `last_release` and `archived`, as they were on the day in `checked`. They are a snapshot, not live values.
 
+### What changed
+
+```bash
+node scripts/changes.mjs 2026-12-01        # the list on that day against the data file on disk
+node scripts/changes.mjs 730527f b392109   # any two commits, tags, branches or days
+node scripts/changes.mjs                   # the last commit against the data file on disk, e.g. after --refresh
+```
+
+The report (Markdown, offline, needs the full git history) names entries that were added, removed, moved, renamed or reworded, licences that changed, and repositories that were archived, went quiet or became active again. Quiet means no commit or release in the 12 months before the day in `checked`.
+
+Licences and activity can only be compared between versions that have `data/list.json` (since 2026-12-23) and were looked up on different days; the report says when that is not the case. Older versions are read from their `README.md`.
+
 ## Pull request steps
 
 1. Fork, create a branch, edit `README.md`.
