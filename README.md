@@ -50,6 +50,7 @@ Not sure where to begin? Pick the question you have:
 - [RD-Agent](https://github.com/microsoft/RD-Agent) — Microsoft's agent for automating data-driven R&D, including quantitative factor and model research.
 - [FinBERT](https://github.com/ProsusAI/finBERT) — Financial sentiment analysis with a pre-trained BERT model.
 - [LLM_trader (Semantic Signal)](https://github.com/qrak/LLM_trader) — Paper-trading LLM agent that renders each closed candle's chart, retrieves its own closed trades as memory, and books a trade only after deterministic checks; every prompt and decision is public.
+- [superdesk-skills](https://github.com/superdesk-one/superdesk-skills) — Four agent skills for beginners (Claude Code, Codex, Cursor): check a coin, read the market, size a trade, review holdings; the agent reads public Superdesk pages before it answers. No API key.
 
 ### MCP Servers
 
