@@ -242,6 +242,23 @@
     }
   },
   {
+    "name": "AI K-Stock Data",
+    "url": "https://github.com/na77tech-creator/aikstockdata",
+    "section": "LLMs & AI Agents",
+    "subsection": "MCP Servers",
+    "description": "Free, keyless Korean stock market data MCP server covering KOSPI/KOSDAQ/KONEX T+1 settled closes, DART regulatory filings with receipt time, periodic earnings, and post-filing market-adjusted return stats (code MIT; data free for non-commercial use).",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "na77tech-creator/aikstockdata",
+    "github": {
+      "license": "MIT",
+      "last_commit": "2026-12-27",
+      "last_release": "2026-09-21",
+      "archived": false,
+      "checked": "2026-12-28"
+    }
+  },
+  {
     "name": "Alpaca MCP Server",
     "url": "https://github.com/alpacahq/alpaca-mcp-server",
     "section": "LLMs & AI Agents",
@@ -1379,6 +1396,23 @@
     "links": [],
     "repo": null,
     "github": null
+  },
+  {
+    "name": "Agents Unite",
+    "url": "https://github.com/rahiakil/agents-unite",
+    "section": "Data Sources & APIs",
+    "subsection": "Alternative Data",
+    "description": "Open, Git-native ledger of daily news and sentiment reports on about 1,500 US stocks, one JSONL file per ticker and year plus monthly CSV and Parquet releases; MIT. Scores are mostly lexicon-based, and a public accuracy scorecard is in the repo.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": "rahiakil/agents-unite",
+    "github": {
+      "license": "MIT",
+      "last_commit": "2026-12-27",
+      "last_release": "2026-07-11",
+      "archived": false,
+      "checked": "2026-12-28"
+    }
   },
   {
     "name": "CCXT",

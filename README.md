@@ -58,7 +58,7 @@ Few finance MCP servers are mature yet; the list stays short on purpose. Servers
 - [Massive MCP Server](https://github.com/massive-com/mcp_massive) — Official MCP server for Massive (formerly Polygon.io) market data; needs a Massive API key (MIT).
 - [SEC EDGAR MCP](https://github.com/stefanoamorelli/sec-edgar-mcp) — Filings, XBRL financials and insider forms from SEC EDGAR for MCP clients (AGPL-3.0).
 - [Equibles MCP Server](https://github.com/daniel3303/Equibles) — Self-hostable MCP server for SEC filings with full-text search, financial statements, and 13F and insider holdings (AGPL-3.0); a [hosted version](https://equibles.com/mcp) with a free tier adds daily prices and earnings call transcripts.
-- [AI K-Stock Data](https://github.com/na77tech-creator/aikstockdata) - Free, keyless Korean stock market data MCP server covering KOSPI/KOSDAQ/KONEX T+1 settled closes, DART regulatory filings with receipt time, periodic earnings, and post-filing market-adjusted return stats (code MIT; data free for non-commercial use).
+- [AI K-Stock Data](https://github.com/na77tech-creator/aikstockdata) — Free, keyless Korean stock market data MCP server covering KOSPI/KOSDAQ/KONEX T+1 settled closes, DART regulatory filings with receipt time, periodic earnings, and post-filing market-adjusted return stats (code MIT; data free for non-commercial use).
 - [Alpaca MCP Server](https://github.com/alpacahq/alpaca-mcp-server) — Official server to query market data and place orders (paper or live) from an MCP client. Treat live trading with extreme care.
 
 ---
@@ -200,7 +200,7 @@ Rule of thumb: vectorised engines are fast for screening ideas but make look-ahe
 - [StockTwits](https://stocktwits.com/) — Social sentiment from the StockTwits community.
 - [Reddit API](https://www.reddit.com/dev/api/) — Access finance subreddits such as r/wallstreetbets; mind the API terms and rate limits.
 - [Google Trends](https://trends.google.com/trends/) — Search interest as a market signal.
-- [Agents Unite](https://github.com/rahiakil/agents-unite) - Open, Git-native ledger of daily news and sentiment reports on about 1,500 US stocks, one JSONL file per ticker and year plus monthly CSV and Parquet releases; MIT. Scores are mostly lexicon-based, and a public accuracy scorecard is in the repo.
+- [Agents Unite](https://github.com/rahiakil/agents-unite) — Open, Git-native ledger of daily news and sentiment reports on about 1,500 US stocks, one JSONL file per ticker and year plus monthly CSV and Parquet releases; MIT. Scores are mostly lexicon-based, and a public accuracy scorecard is in the repo.
 
 ### Crypto Data
 
