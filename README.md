@@ -229,6 +229,7 @@ Rule of thumb: vectorised engines are fast for screening ideas but make look-ahe
 - [Can ChatGPT Forecast Stock Price Movements?](https://arxiv.org/abs/2304.07619) — Lopez-Lira & Tang (2023). News-based LLM signals; read together with the look-ahead warnings in Pitfalls.
 - [FinanceBench: A New Benchmark for Financial Question Answering](https://arxiv.org/abs/2311.11944) — Islam et al. (2023).
 - [FinBen: A Holistic Financial Benchmark for Large Language Models](https://arxiv.org/abs/2402.12659) — Xie et al. (2024); code: [FinBen](https://github.com/The-FinAI/FinBen) (MIT).
+- [AgonAlpha: Autonomous Alpha Discovery via Prompt Economy and Scalable Agentic Search](https://arxiv.org/abs/2608.11250) — Ye et al. (2026). Autonomous discovery of trading alpha factors with LLM agents.
 
 ### Time-Series Foundation Models
 
