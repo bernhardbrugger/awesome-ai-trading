@@ -197,6 +197,7 @@ Rule of thumb: vectorised engines are fast for screening ideas but make look-ahe
 
 - [Quiver Quantitative](https://www.quiverquant.com/) — Congressional trading, lobbying, insider trades and more.
 - [AlphaYou](https://alphayou.net) — Congress, insider, 13F fund and public Hyperliquid trader data with links to original filings, also as an MCP server and Claude/ChatGPT connector; free tier (free API/MCP key, 100 request units a day), paid plans for more.
+- [Feel.cash stock perp funding](https://feel.cash/research/feel-equity-perps-weekend-funding-2026-12.csv) — Free CSV comparing gross and net funding for seven Hyperliquid equity perpetuals over four December 2026 weekends (28 rows). Each row covers 48 hourly payments and flags the Christmas sample.
 - [StockTwits](https://stocktwits.com/) — Social sentiment from the StockTwits community.
 - [Reddit API](https://www.reddit.com/dev/api/) — Access finance subreddits such as r/wallstreetbets; mind the API terms and rate limits.
 - [Google Trends](https://trends.google.com/trends/) — Search interest as a market signal.
