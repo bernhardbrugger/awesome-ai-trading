@@ -1591,6 +1591,17 @@
     "github": null
   },
   {
+    "name": "AgonAlpha: Autonomous Alpha Discovery via Prompt Economy and Scalable Agentic Search",
+    "url": "https://arxiv.org/abs/2608.11250",
+    "section": "Research Papers",
+    "subsection": "LLMs & Agents",
+    "description": "Ye et al. (2026). Autonomous discovery of trading alpha factors with LLM agents.",
+    "barely_maintained": false,
+    "links": [],
+    "repo": null,
+    "github": null
+  },
+  {
     "name": "Chronos: Learning the Language of Time Series",
     "url": "https://arxiv.org/abs/2403.07815",
     "section": "Research Papers",
