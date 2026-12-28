@@ -220,15 +220,14 @@ Rule of thumb: vectorised engines are fast for screening ideas but make look-ahe
 
 ### LLMs & Agents
 
-- [AgonAlpha: Autonomous Alpha Discovery via Prompt Economy and Scalable Agentic Search](https://arxiv.org/abs/2608.11250) — Ye et al. (2026). Autonomous discovery of trading alpha factors with LLM agents.
 - [BloombergGPT: A Large Language Model for Finance](https://arxiv.org/abs/2303.17564) — Wu et al. (2023).
 - [FinGPT: Open-Source Financial Large Language Models](https://arxiv.org/abs/2306.06031) — Yang et al. (2023).
 - [FinRobot: An Open-Source AI Agent Platform for Financial Applications](https://arxiv.org/abs/2405.14767) — Yang et al. (2024).
-- [LLMs Meet Finance: Fine-Tuning Foundation Models for the Open FinLLM Leaderboard](https://arxiv.org/abs/2504.13125) — Rao et al. (2025). Fine-tuning foundation models for financial tasks.
 - [TradingAgents: Multi-Agents LLM Financial Trading Framework](https://arxiv.org/abs/2412.20138) — Xiao et al. (2024).
 - [Can ChatGPT Forecast Stock Price Movements?](https://arxiv.org/abs/2304.07619) — Lopez-Lira & Tang (2023). News-based LLM signals; read together with the look-ahead warnings in Pitfalls.
 - [FinanceBench: A New Benchmark for Financial Question Answering](https://arxiv.org/abs/2311.11944) — Islam et al. (2023).
 - [FinBen: A Holistic Financial Benchmark for Large Language Models](https://arxiv.org/abs/2402.12659) — Xie et al. (2024); code: [FinBen](https://github.com/The-FinAI/FinBen) (MIT).
+- [AgonAlpha: Autonomous Alpha Discovery via Prompt Economy and Scalable Agentic Search](https://arxiv.org/abs/2608.11250) — Ye et al. (2026). Autonomous discovery of trading alpha factors with LLM agents.
 
 ### Time-Series Foundation Models
 
