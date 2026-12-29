@@ -60,6 +60,8 @@ Few finance MCP servers are mature yet; the list stays short on purpose. Servers
 - [Equibles MCP Server](https://github.com/daniel3303/Equibles) — Self-hostable MCP server for SEC filings with full-text search, financial statements, and 13F and insider holdings (AGPL-3.0); a [hosted version](https://equibles.com/mcp) with a free tier adds daily prices and earnings call transcripts.
 - [AI K-Stock Data](https://github.com/na77tech-creator/aikstockdata) — Free, keyless Korean stock market data MCP server covering KOSPI/KOSDAQ/KONEX T+1 settled closes, DART regulatory filings with receipt time, periodic earnings, and post-filing market-adjusted return stats (code MIT; data free for non-commercial use).
 - [Alpaca MCP Server](https://github.com/alpacahq/alpaca-mcp-server) — Official server to query market data and place orders (paper or live) from an MCP client. Treat live trading with extreme care.
+- [Atlas Risk Guard](https://github.com/cezzv0816-max/atlas-risk-guard) — Zero-dependency Python Fail-Closed pre-trade risk firewall, MCP server, and transparent stdio proxy for AI trading agents (MIT).
+
 
 ---
 
@@ -142,6 +144,7 @@ Rule of thumb: vectorised engines are fast for screening ideas but make look-ahe
 - [ffn](https://github.com/pmorissette/ffn) — Financial functions for Pandas: performance statistics, drawdowns, returns and plotting.
 - [FinanceToolkit](https://github.com/JerBouma/FinanceToolkit) — Over 1,100 financial ratios, models, performance and risk measures with every formula visible in the code; data from Financial Modeling Prep (free key: 250 requests a day, 5 years of data, US listings only) with Yahoo Finance as fallback, also usable as an MCP server (MIT).
 - [QuantLib](https://github.com/lballabio/QuantLib) — The standard open-source library for pricing derivatives, curves and fixed income (C++ with Python bindings, BSD-style licence).
+- [Atlas Risk Cockpit](https://github.com/cezzv0816-max/atlas-risk-cockpit) — Local read-only trading safety harness HUD, desktop app, and Android APK for live pre-trade risk monitoring and SHA-256 audit verification (MIT).
 
 ---
 
