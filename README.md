@@ -315,6 +315,7 @@ Starting points for research, not recommendations. For a searchable collection w
 
 ### Blogs & Newsletters
 
+- [Defacto Peace](https://defactopeace.com/) — Free educational showcase of rule-based, long-only practice trading desks tracked in the open and compared with holding BTC or ETH; not financial advice.
 - [QuantInsti Blog](https://blog.quantinsti.com/) — Algorithmic and quantitative trading education.
 - [Robot Wealth](https://robotwealth.com/blog/) — Systematic trading research and insights.
 - [Flirting with Models (Newfound Research)](https://blog.thinknewfound.com/) — Quantitative portfolio research.
